@@ -4,5 +4,11 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  overflow: hidden;
+}
+
+:root {
+  --bg-img: url('./assets/design/bg.png');
+  --charcoal: #0a0a0a;
+  --spicy: #e11d48;
+  --fresh: #bef264;
 }

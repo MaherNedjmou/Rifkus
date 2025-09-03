@@ -1,10 +1,14 @@
-import './App.css'
+import { ScrollTrigger, ScrollSmoother, SplitText } from "gsap/all"
+import { gsap } from "gsap"
+import Hero from "./sections/Hero"
+
+gsap.registerPlugin(ScrollTrigger, ScrollSmoother, SplitText)
 
 function App() {
 
   return (
     <>
-      <h1 className='text-3xl font-bold text-center'>Rifkus</h1>
+      <Hero/>
     </>
   )
 }
