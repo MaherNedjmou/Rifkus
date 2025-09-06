@@ -1,4 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
 @import "tailwindcss";
+
 
 * {
   margin: 0;
@@ -7,8 +9,13 @@
 }
 
 :root {
-  --bg-img: url('./assets/design/bg.png');
   --charcoal: #0a0a0a;
   --spicy: #e11d48;
   --fresh: #bef264;
+}
+
+body {
+  background-color: var(--charcoal);
+  color: #f0f0f0;
+  font-family: 'Anton', sans-serif;
 }
