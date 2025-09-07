@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react"
 import { motion } from "framer-motion"
 import gsap from "gsap"
-import chicken_rings from "../assets/bags/Rifkus_chicken_rings.png"
+import pizza from "../assets/bags/Rifkus_pizza_rings.png"
 import three_cheese from "../assets/bags/Rifkus_three_cheese.png"
 import chilli_lemon from "../assets/bags/Rifkus_hadil_bag.png"
 import logo from "../assets/design/Rifkus_logo.png"
@@ -35,12 +35,12 @@ const CTA = () => {
   }, [])
 
   return (
-    <div className="relative flex justify-center items-center h-[70vh] overflow-hidden" style={{ backgroundImage: `url(${bg})`, backdropFilter: 'blur(5px)', backgroundSize: 'cover', backgroundPosition: 'center' }}>
+    <div className="relative flex justify-center items-center h-[70vh] overflow-hidden" style={{ backgroundImage: `url(${bg})`, backdropFilter: 'blur(5px)', backgroundSize: 'cover', backgroundPosition: 'center', backgroundAttachment: 'fixed' }}>
       <div className="relative flex justify-center items-center">
         {/* Left Bag */}
         <motion.img
-          src={chicken_rings}
-          alt="Chicken Rings"
+          src={pizza}
+          alt="pizza"
           className="w-64 absolute -left-40"
           initial={{ rotate: -10, y: 20 }}
           animate={{ rotate: -10, y: 20 }}

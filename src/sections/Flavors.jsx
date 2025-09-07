@@ -36,7 +36,7 @@ const Flavors = () => {
       cornerImage: beef,
       color: "#7E40A0",
       tagline: "Bold & Meaty",
-      description: "Packed with savory beef flavor"
+      description: "Smokey beef meets cheddar cheese"
     },
     {
       id: 2,
@@ -44,7 +44,7 @@ const Flavors = () => {
       image: chicken_rings,
       cornerImage: chicken,
       color: "#1E1E1E",
-      tagline: "Crispy Crunch",
+      tagline: "Grilled Delight",
       description: "Golden rings of chicken goodness"
     },
     {
@@ -54,7 +54,7 @@ const Flavors = () => {
       cornerImage: ketchup_bottle,
       color: "#B93837",
       tagline: "Classic Taste",
-      description: "The timeless tangy favorite"
+      description: "Ketchup, the classic, the best"
     },
     {
       id: 4,
@@ -62,7 +62,7 @@ const Flavors = () => {
       image: peanut_ball,
       cornerImage: peanut,
       color: "#B74948",
-      tagline: "Nutty Delight",
+      tagline: "Nutty Crunch",
       description: "Crunchy peanut perfection"
     },
     {
@@ -72,7 +72,7 @@ const Flavors = () => {
       cornerImage: pizza,
       color: "#3F91B0",
       tagline: "Italian Inspired",
-      description: "Pizza flavors in every bite"
+      description: "A slice of pizza in every bite"
     },
     {
       id: 6,
@@ -80,8 +80,8 @@ const Flavors = () => {
       image: three_cheese,
       cornerImage: cheese,
       color: "#C9A64C",
-      tagline: "Triple Indulgence",
-      description: "Three times the cheesy goodness"
+      tagline: "Cheesy Trio",
+      description: "Three times the cheesy flavor"
     }, 
     {
       id: 7,
@@ -443,10 +443,12 @@ const Flavors = () => {
 
               {/* Text Content - Animated */}
               <div className="flavor-text space-y-8 max-w-lg">
-                <div className="inline-block px-6 py-3 rounded-full bg-white/90 backdrop-blur-sm font-semibold text-lg shadow-lg">
-                  <span style={{ color: flavor.color }}>{flavor.tagline}</span>
+                <div className="rounded-full bg-white/90 backdrop-blur-sm font-semibold text-lg shadow-lg px-3 py-3 w-[8vw] " >
+                  <span className="block text-center" style={{ color: flavor.color }}>
+                    {flavor.tagline}
+                  </span>
                 </div>
-                
+
                 <h3 className="text-8xl font-black leading-tight text-white drop-shadow-xl">
                   {flavor.name}
                 </h3>

@@ -10,6 +10,7 @@ import chip1 from '../assets/consumptions/chip1.png';
 import chip2 from '../assets/consumptions/chip2.png';
 import chip3 from '../assets/consumptions/chip3.png';
 import chip4 from '../assets/consumptions/chip4.png';
+import red_badge from '../assets/design/red_badge.png';
 import fire from '../assets/gifs/fire.gif';
 
 
@@ -20,6 +21,7 @@ const Hero = () => {
   const bagRef = useRef(null);
   const containerRef = useRef(null);
   const fixedContentRef = useRef(null);
+  const redBadgeRef = useRef(null);
   const chilli1Ref = useRef(null);
   const chilli2Ref = useRef(null);
   const lemon1Ref = useRef(null);
@@ -110,6 +112,28 @@ const Hero = () => {
         pin: fixedContentRef.current,
         pinSpacing: true,
         scrub: false,
+      });
+    }
+
+    // Red badge animation
+    if (redBadgeRef.current) {
+      gsap.set(redBadgeRef.current, {
+        scale: 0,
+        rotation: -15,
+        opacity: 0,
+      });
+
+      gsap.to(redBadgeRef.current, {
+        scale: 1,
+        rotation: 8,
+        opacity: 1,
+        duration: 2,
+        ease: "back.out(1.7)",
+        scrollTrigger: {
+          trigger: fillerTextRef.current,
+          start: "top 80%",
+          toggleActions: "play none none reverse"
+        }
       });
     }
 
@@ -339,7 +363,7 @@ const Hero = () => {
             className="text-6xl md:text-8xl lg:text-9xl font-bold mb-8"
             style={{ letterSpacing: '0.02em', lineHeight: '0.9' }}
           >
-            CHILLI X LEMON
+            CHILLI X LEMON
           </h1>
 
           <img
@@ -428,32 +452,32 @@ const Hero = () => {
         />
       </div>
 
-<div
-  className="absolute left-30 right-30 inset-0 flex justify-between items-center px-10 pointer-events-none"
-  style={{ zIndex: 10 }}
->
-  {/* Left Text */}
-  <div className="text-left max-w-xs">
-    <h3 className="text-lg md:text-2xl lg:text-3xl font-bold text-red-400 mb-2 opacity-80">
-      SPICY
-    </h3>
-    <p className="text-sm md:text-[1.3rem] text-gray-300 opacity-70">
-      Fiery heat that awakens your senses <br />
-      and ignites your taste with every bite
-    </p>
-  </div>
+      <div
+        className="absolute left-30 right-30 inset-0 flex justify-between items-center px-10 pointer-events-none"
+        style={{ zIndex: 10 }}
+      >
+        {/* Left Text */}
+        <div className="text-left max-w-xs">
+          <h3 className="text-lg md:text-2xl lg:text-3xl font-bold text-red-400 mb-2 opacity-80">
+            SPICY
+          </h3>
+          <p className="text-sm md:text-[1.3rem] text-gray-300 opacity-70">
+            Fiery heat that awakens your senses <br />
+            and ignites your taste with every bite
+          </p>
+        </div>
 
-  {/* Right Text */}
-  <div className="text-right max-w-xs">
-    <h3 className="text-lg md:text-2xl lg:text-3xl font-bold text-yellow-400 mb-2 opacity-80">
-      ZESTY
-    </h3>
-    <p className="text-sm md:text-[1.3rem] text-gray-300 opacity-70">
-      Fresh zest that tingles your tongue <br />
-      and leaves you craving for more
-    </p>
-  </div>
-</div>
+        {/* Right Text */}
+        <div className="text-right max-w-xs">
+          <h3 className="text-lg md:text-2xl lg:text-3xl font-bold text-yellow-400 mb-2 opacity-80">
+            ZESTY
+          </h3>
+          <p className="text-sm md:text-[1.3rem] text-gray-300 opacity-70">
+            Fresh zest that tingles your tongue <br />
+            and gives you a burst of sensation
+          </p>
+        </div>
+      </div>
 
 
       <section
@@ -466,11 +490,20 @@ const Hero = () => {
             className="max-w-xl text-left opacity-0"
             ref={fillerTextRef}
           >
-            <h2 className="text-4xl md:text-6xl font-bold text-gray-100 mb-4">
-              The Ultimate Fusion
+            <h2 className="text-4xl md:text-6xl font-bold text-gray-100 mb-6 relative">
+              The Ultimate <span className="relative inline-block">
+                New
+                <img
+                  ref={redBadgeRef}
+                  src={red_badge}
+                  alt=""
+                  className="absolute -top-4 -right-0 w-16 h-16 md:w-2xl md:h-auto"
+                  style={{ zIndex: -1 }}
+                />
+              </span> Flavors Fusion
             </h2>
             <p className="text-lg md:text-xl text-gray-300">
-              Spicy and zesty, our Chilli x Lemon chips deliver a flavor explosion
+              Spicy and zesty !! our Chilli x Lemon chips deliver a flavor <br /> explosion that will leave you craving for more
             </p>
           </div>
 
