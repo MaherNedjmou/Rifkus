@@ -363,7 +363,7 @@ const Hero = () => {
             className="text-6xl md:text-8xl lg:text-9xl font-bold mb-8"
             style={{ letterSpacing: '0.02em', lineHeight: '0.9' }}
           >
-            CHILLI X LEMON
+            CHILLI X LEMON
           </h1>
 
           <img
