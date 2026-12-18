@@ -18,12 +18,6 @@ Instead of approaching the challenge as a graphic designer, I decided to bring m
 
 This project is my way of exploring how a great design idea can be extended into a digital experience.
 
-### 🎬 Website Showcase
-
-Here's a video showcasing the Rifkus website:
-
-<video src="https://raw.githubusercontent.com/MaherNedjmou/Rifkus/main/docs/videos/video.mp4" controls width="100%"></video>
-
 ### 🌐 Live Demo
 
 Explore the website: **[rifkus.vercel.app](https://rifkus.vercel.app)**
