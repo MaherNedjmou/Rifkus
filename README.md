@@ -1,12 +1,45 @@
-# React + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<img src="https://raw.githubusercontent.com/MaherNedjmou/Rifkus/main/public/Rifkus_logo.png" width="200" alt="Rifkus Logo" />
 
-Currently, two official plugins are available:
+## Rifkus Website Showcase
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+</div>
 
-## Expanding the ESLint configuration
+## About
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Rifkus began with a packaging design competition: creating a visual identity for a bag of chips.
+
+While exploring the submissions, I came across a beautiful packaging design by the talented **[Hadil Guidoum](https://www.linkedin.com/in/hadil-guidoum-6445b6372/)**. Her creativity and work caught my attention and became the inspiration behind this project.
+
+<img src="https://raw.githubusercontent.com/MaherNedjmou/Rifkus/main/src/assets/bags/Rifkus_hadil_bag.png" width="350" alt="Original Rifkus packaging design by Hadil Guidoum" />
+
+Instead of approaching the challenge as a graphic designer, I decided to bring my own perspective as a **web developer**. I took inspiration from Hadil's packaging concept and transformed it into an interactive brand showcase, featuring animated visuals, product packaging, and different flavors.
+
+This project is my way of exploring how a great design idea can be extended into a digital experience.
+
+### 🎬 Website Showcase
+
+Here's a video showcasing the Rifkus website:
+
+<video src="https://raw.githubusercontent.com/MaherNedjmou/Rifkus/main/docs/videos/video.mp4" controls width="100%"></video>
+
+### 🌐 Live Demo
+
+Explore the website: **[rifkus.vercel.app](https://rifkus.vercel.app)**
+
+## Tech Stack
+
+- React
+- Vite
+- Tailwind CSS
+- GSAP
+- Framer Motion
+- Lucide React
+
+## Credits
+
+- **Original Packaging Design & Inspiration:** [Hadil Guidoum](https://www.linkedin.com/in/hadil-guidoum-6445b6372/)
+- **Web Development:** [Maher Nedjmou](https://www.linkedin.com/in/mahernedjmou/)
+
+---
